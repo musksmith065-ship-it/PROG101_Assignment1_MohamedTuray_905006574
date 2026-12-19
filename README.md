@@ -3,7 +3,7 @@
 **Triage and Queue Management System for Community Health Centres in Sierra Leone**
 
 PROG101: Principles of Programming Logic and Design | Assignment 1
-Limkokwing University of Creative Technology, Sierra Leone
+Limkokwing University of Creative Technology, Sierra Leone.
 Department of Information and Communication Technology | Semester 01 (September 2026 to January 2027)
 
 | | |
